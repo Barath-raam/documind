@@ -1,0 +1,21 @@
+.env
+.documind_data/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Test caches
+.pytest_cache/
+pytest-cache-files-*/
+
+# Python environments and generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local document data and secrets
+.env
+.documind_data/
